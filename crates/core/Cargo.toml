@@ -1,0 +1,14 @@
+[package]
+name = "hft-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "hft_core"
+
+[features]
+default = []
+panic-alloc = []
+
+[dependencies]

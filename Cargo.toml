@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/core",
+  "crates/md-feed",
+  "crates/book",
+  "crates/strategy",
+  "crates/risk",
+  "crates/gateway",
+  "crates/backtest",
+  "crates/sim",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
