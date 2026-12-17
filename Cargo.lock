@@ -21,6 +21,9 @@ version = "0.1.0"
 [[package]]
 name = "md-feed"
 version = "0.1.0"
+dependencies = [
+ "hft-core",
+]
 
 [[package]]
 name = "risk"
